@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locations &amp; Hubs — MØCHA | Kanpur, Lucknow &amp; Delhi Demo Branches</title>
+  <meta name="description" content="Find your nearest MØCHA specialty café hub in Kanpur, Lucknow, and Delhi. Explore operating hours, live seating vibes, amenities, WiFi speeds, and directions.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><i class="fa-solid fa-moon"></i> <span>All MØCHA hubs open late till 1:00 AM for late-night study &amp; conversations</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-wifi"></i> <span>300+ Mbps Fiber WiFi &amp; power sockets at every booth</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-dog"></i> <span>All outdoor patios are 100% pet-friendly with complimentary water bowls</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-moon"></i> <span>All MØCHA hubs open late till 1:00 AM for late-night study &amp; conversations</span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="header-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-glyph">M</span>
+        <span>MØCHA</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <div class="nav-item-dropdown">
+          <a href="menu.html" class="nav-link">Menu <i class="fa-solid fa-chevron-down" style="font-size: 0.7em; margin-left: 3px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="menu.html#coffee" class="dropdown-item"><i class="fa-solid fa-mug-saucer"></i> Specialty Coffee</a>
+            <a href="menu.html#matcha" class="dropdown-item"><i class="fa-solid fa-leaf"></i> Ceremonial Matcha</a>
+            <a href="menu.html#coolers" class="dropdown-item"><i class="fa-solid fa-glass-water"></i> Artisanal Coolers</a>
+            <a href="menu.html#shakes" class="dropdown-item"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</a>
+            <a href="menu.html#bakery" class="dropdown-item"><i class="fa-solid fa-bread-slice"></i> Fresh Bakery</a>
+            <a href="menu.html#food" class="dropdown-item"><i class="fa-solid fa-burger"></i> Comfort Food</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="locations.html" class="nav-link active">Locations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Switch Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="locations.html" class="btn btn-primary btn-sm">
+          <span>Find a Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-glyph">M</span>
+          <span>MØCHA</span>
+        </a>
+        <button class="drawer-close-btn" style="font-size: 1.5rem; color: var(--text-primary);"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="menu.html" class="mobile-nav-link">Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link">Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="events.html" class="mobile-nav-link">Events <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="locations.html" class="mobile-nav-link active">Locations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div>
+      <a href="contact.html" class="btn btn-accent" style="width: 100%; margin-bottom: 0.75rem;">Get in Touch</a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Good Coffee. Better Vibes. IRL.</p>
+    </div>
+  </aside>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+        <span>Our Locations</span>
+      </div>
+      <h1 class="page-hero-title">Find Your Corner</h1>
+      <p class="page-hero-subtitle">
+        Three aesthetic urban sanctuaries in North India. Designed for studying, late-night deep work, and effortless conversations.
+      </p>
+    </div>
+  </section>
+
+  <!-- Locations Switcher Section -->
+  <section class="section">
+    <div class="container">
+      
+      <!-- Branch Selector Tabs -->
+      <div class="location-selector-tabs">
+        <button class="location-tab active" data-location="kanpur">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>MØCHA Kanpur</span>
+        </button>
+        <button class="location-tab" data-location="lucknow">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>MØCHA Lucknow</span>
+        </button>
+        <button class="location-tab" data-location="delhi">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>MØCHA Delhi</span>
+        </button>
+      </div>
+
+      <!-- 1. KANPUR DETAIL VIEW -->
+      <div class="location-detail-grid location-detail-view" data-location="kanpur">
+        <div class="location-card-info">
+          <span class="demo-branch-tag"><i class="fa-solid fa-flask"></i> Fictional Demo Hub</span>
+          <h2 class="location-title">MØCHA Kanpur</h2>
+          <div class="location-address">
+            <i class="fa-solid fa-map-pin"></i>
+            <span>14/112, Swaroop Nagar Main Boulevard, Near Motijheel Park, Kanpur, Uttar Pradesh 208002</span>
+          </div>
+
+          <div class="location-status-badge open">
+            <span class="pulse-dot"></span>
+            <span>Open Now • 8:00 AM – 1:00 AM (Late Night Friendly)</span>
+          </div>
+
+          <!-- Live Vibe & Seating Meter -->
+          <div class="vibe-meter-box">
+            <div class="vibe-meter-header">
+              <span>Current Vibe: <strong>Lo-Fi Study &amp; Chill Beats</strong></span>
+              <span style="color: var(--accent-sage); font-weight: 700;">62% Seats Available</span>
+            </div>
+            <div class="vibe-progress-bar">
+              <div class="vibe-progress-fill" style="width: 38%;"></div>
+            </div>
+          </div>
+
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 1.25rem;">Hub Amenities</h3>
+          <div class="amenities-list">
+            <div class="amenity-item"><i class="fa-solid fa-wifi"></i> 350 Mbps Optical Fiber</div>
+            <div class="amenity-item"><i class="fa-solid fa-plug"></i> Sockets at Every Booth</div>
+            <div class="amenity-item"><i class="fa-solid fa-paw"></i> Pet-Friendly Garden Patio</div>
+            <div class="amenity-item"><i class="fa-solid fa-car"></i> Complimentary Valet</div>
+            <div class="amenity-item"><i class="fa-solid fa-record-vinyl"></i> Vinyl Listening Station</div>
+            <div class="amenity-item"><i class="fa-solid fa-wheelchair"></i> Step-Free Accessible</div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+            </a>
+            <a href="https://wa.me/919876543210?text=Hey%20MOCHA%20Kanpur!%20Is%20there%20a%20quiet%20table%20available%20for%203%20people?" target="_blank" rel="noopener" class="btn btn-secondary">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp Branch
+            </a>
+          </div>
+        </div>
+
+        <!-- Map Simulation -->
+        <div class="location-map-card">
+          <div class="map-placeholder-frame">
+            <div class="map-pin">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.25rem;">Swaroop Nagar Hub</h3>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 280px; margin-bottom: 1.25rem;">
+              Walking distance from Motijheel Metro Station. Ample 2-wheeler &amp; 4-wheeler parking.
+            </p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-map-location-dot"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. LUCKNOW DETAIL VIEW -->
+      <div class="location-detail-grid location-detail-view" data-location="lucknow" style="display: none;">
+        <div class="location-card-info">
+          <span class="demo-branch-tag"><i class="fa-solid fa-flask"></i> Fictional Demo Hub</span>
+          <h2 class="location-title">MØCHA Lucknow</h2>
+          <div class="location-address">
+            <i class="fa-solid fa-map-pin"></i>
+            <span>3/42, Vibhuti Khand, Near Riverside Mall, Gomti Nagar, Lucknow, Uttar Pradesh 226010</span>
+          </div>
+
+          <div class="location-status-badge open">
+            <span class="pulse-dot"></span>
+            <span>Open Now • 8:00 AM – 12:00 Midnight</span>
+          </div>
+
+          <!-- Live Vibe & Seating Meter -->
+          <div class="vibe-meter-box">
+            <div class="vibe-meter-header">
+              <span>Current Vibe: <strong>Sunset Rooftop Acoustics</strong></span>
+              <span style="color: var(--accent-terracotta); font-weight: 700;">45% Seats Available</span>
+            </div>
+            <div class="vibe-progress-bar">
+              <div class="vibe-progress-fill" style="width: 55%; background: linear-gradient(90deg, #F59F00, #E03131);"></div>
+            </div>
+          </div>
+
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 1.25rem;">Hub Amenities</h3>
+          <div class="amenities-list">
+            <div class="amenity-item"><i class="fa-solid fa-wifi"></i> 400 Mbps Superfast WiFi</div>
+            <div class="amenity-item"><i class="fa-solid fa-cloud-sun"></i> Sunset Rooftop Lounge</div>
+            <div class="amenity-item"><i class="fa-solid fa-users-rectangle"></i> 6-Person Creator Boardroom</div>
+            <div class="amenity-item"><i class="fa-solid fa-square-parking"></i> Basement Car Parking</div>
+            <div class="amenity-item"><i class="fa-solid fa-volume-xmark"></i> Sound-Dampened Study Pods</div>
+            <div class="amenity-item"><i class="fa-solid fa-paw"></i> Pet Friendly Deck</div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+            </a>
+            <a href="https://wa.me/919876543211?text=Hey%20MOCHA%20Lucknow!%20Can%20I%20book%20the%20rooftop%20table?" target="_blank" rel="noopener" class="btn btn-secondary">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp Branch
+            </a>
+          </div>
+        </div>
+
+        <div class="location-map-card">
+          <div class="map-placeholder-frame">
+            <div class="map-pin">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.25rem;">Gomti Nagar Hub</h3>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 280px; margin-bottom: 1.25rem;">
+              Located on Vibhuti Khand main commercial avenue. 5 mins from Gomti Nagar Railway Station.
+            </p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-map-location-dot"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. DELHI DETAIL VIEW -->
+      <div class="location-detail-grid location-detail-view" data-location="delhi" style="display: none;">
+        <div class="location-card-info">
+          <span class="demo-branch-tag"><i class="fa-solid fa-flask"></i> Fictional Demo Hub</span>
+          <h2 class="location-title">MØCHA Delhi</h2>
+          <div class="location-address">
+            <i class="fa-solid fa-map-pin"></i>
+            <span>21-A, Deer Park Road, Hauz Khas Village, New Delhi, DL 110016</span>
+          </div>
+
+          <div class="location-status-badge open">
+            <span class="pulse-dot"></span>
+            <span>Open Now • 7:30 AM – 1:30 AM (Late Night Flagship)</span>
+          </div>
+
+          <!-- Live Vibe & Seating Meter -->
+          <div class="vibe-meter-box">
+            <div class="vibe-meter-header">
+              <span>Current Vibe: <strong>Lake-View Creative Sprint</strong></span>
+              <span style="color: var(--accent-sage); font-weight: 700;">50% Seats Available</span>
+            </div>
+            <div class="vibe-progress-bar">
+              <div class="vibe-progress-fill" style="width: 50%;"></div>
+            </div>
+          </div>
+
+          <h3 style="font-size: 1.15rem; font-weight: 700; margin-bottom: 1.25rem;">Hub Amenities</h3>
+          <div class="amenities-list">
+            <div class="amenity-item"><i class="fa-solid fa-wifi"></i> 500 Mbps Gigabit WiFi</div>
+            <div class="amenity-item"><i class="fa-solid fa-water"></i> Lake &amp; Deer Park Balcony</div>
+            <div class="amenity-item"><i class="fa-solid fa-podcast"></i> Soundproof Podcast Booth</div>
+            <div class="amenity-item"><i class="fa-solid fa-flask-vial"></i> Single-Origin Cupping Lab</div>
+            <div class="amenity-item"><i class="fa-solid fa-plug-circle-bolt"></i> Fast USB-C Charging</div>
+            <div class="amenity-item"><i class="fa-solid fa-paw"></i> Dogs &amp; Cats Welcome</div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+            </a>
+            <a href="https://wa.me/919876543212?text=Hey%20MOCHA%20Delhi!%20Reserving%20a%20study%20booth" target="_blank" rel="noopener" class="btn btn-secondary">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp Branch
+            </a>
+          </div>
+        </div>
+
+        <div class="location-map-card">
+          <div class="map-placeholder-frame">
+            <div class="map-pin">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h3 style="font-size: 1.35rem; font-weight: 800; margin-bottom: 0.25rem;">Hauz Khas Flagship</h3>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 280px; margin-bottom: 1.25rem;">
+              Overlooking the historic Hauz Khas lake and monuments. 3 mins from Green Park Metro.
+            </p>
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-map-location-dot"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-glyph">M</span>
+            <span>MØCHA</span>
+          </a>
+          <p class="footer-tagline">
+            “Good Coffee. Better Vibes.” <br>
+            A fictional specialty café crafted for Gen-Z creators, students, and urban coffee lovers in India.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Digital Menu</a></li>
+            <li><a href="about.html" class="footer-link">Our Story &amp; Philosophy</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Community Events</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Demo Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html" class="footer-link">MØCHA Kanpur (Swaroop Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Lucknow (Gomti Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Delhi (Hauz Khas)</a></li>
+            <li><a href="contact.html" class="footer-link">Table Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">The Secret Menu</h4>
+          <p class="footer-newsletter-text">Subscribe for weekly secret roast drops, playlist updates, and early event passes.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 MØCHA Café Brand. All Rights Reserved.</div>
+        <div class="demo-disclaimer-pill">
+          <i class="fa-solid fa-circle-info"></i> Fictional demo café website crafted for presentation &amp; client portfolio.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Lo-Fi Music Widget -->
+  <div class="floating-music-bar" title="Click to play / pause MØCHA Radio">
+    <div class="music-cover">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="music-info">
+      <span class="music-title">MØCHA Radio • Lo-Fi Espresso</span>
+      <span class="music-status">
+        <span class="wave-bars">
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+        </span>
+        <span class="music-status-text">Playing Vibe</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions-right">
+    <button class="back-to-top-btn" title="Back to top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/919876543210?text=Hey%20MOCHA!%20I'd%20like%20to%20get%20directions%20to%20your%20nearest%20cafe" target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Master JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story &amp; Philosophy — MØCHA | Not Just A Café</title>
+  <meta name="description" content="Discover the story behind MØCHA. An editorial coffee space designed for study, deep work, creative projects, and unforgettable conversations in India.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-mug-hot"></i> <span>Now Brewing: <span class="highlight">Chikmagalur Washed Red Honey</span> Single Origin</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-music"></i> <span>Curated Spotify Playlists updated every Monday morning</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="header-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-glyph">M</span>
+        <span>MØCHA</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <div class="nav-item-dropdown">
+          <a href="menu.html" class="nav-link">Menu <i class="fa-solid fa-chevron-down" style="font-size: 0.7em; margin-left: 3px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="menu.html#coffee" class="dropdown-item"><i class="fa-solid fa-mug-saucer"></i> Specialty Coffee</a>
+            <a href="menu.html#matcha" class="dropdown-item"><i class="fa-solid fa-leaf"></i> Ceremonial Matcha</a>
+            <a href="menu.html#coolers" class="dropdown-item"><i class="fa-solid fa-glass-water"></i> Artisanal Coolers</a>
+            <a href="menu.html#shakes" class="dropdown-item"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</a>
+            <a href="menu.html#bakery" class="dropdown-item"><i class="fa-solid fa-bread-slice"></i> Fresh Bakery</a>
+            <a href="menu.html#food" class="dropdown-item"><i class="fa-solid fa-burger"></i> Comfort Food</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Switch Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="locations.html" class="btn btn-primary btn-sm">
+          <span>Find a Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-glyph">M</span>
+          <span>MØCHA</span>
+        </a>
+        <button class="drawer-close-btn" style="font-size: 1.5rem; color: var(--text-primary);"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="menu.html" class="mobile-nav-link">Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="mobile-nav-link active">About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link">Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="events.html" class="mobile-nav-link">Events <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="locations.html" class="mobile-nav-link">Locations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div>
+      <a href="locations.html" class="btn btn-accent" style="width: 100%; margin-bottom: 0.75rem;">Visit A Hub</a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Good Coffee. Better Vibes. IRL.</p>
+    </div>
+  </aside>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+        <span>About MØCHA</span>
+      </div>
+      <h1 class="page-hero-title">Good Coffee. Better Vibes.</h1>
+      <p class="page-hero-subtitle">
+        We didn't just build a coffee shop. We created an urban third space for the dreamers, late-night crammers, playlist curators, and conversationalists.
+      </p>
+    </div>
+  </section>
+
+  <!-- 1. Our Story -->
+  <section class="section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-content reveal">
+          <span class="section-tag"><i class="fa-solid fa-seedling"></i> Origin Story</span>
+          <h2>Born out of cold library basements &amp; stale instant coffee.</h2>
+          <p>
+            MØCHA started back in 2022 with four friends in college who were sick of sterile coffee chains with broken sockets, aggressive security guards, and ₹400 bitter dark roasts that tasted like burnt rubber.
+          </p>
+          <p>
+            We envisioned a space where warm wood textures, gentle natural light, honest prices, high-speed WiFi, and 100% single-origin Indian Arabica meet under one roof. No corporate rules. No rushing out after 30 minutes.
+          </p>
+          <div class="quote-highlight">
+            “We wanted a place where doing nothing feels productive, and working feels like a hangout.”
+          </div>
+        </div>
+
+        <div class="story-media reveal">
+          <div class="story-img-main">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&auto=format&fit=crop&q=80" alt="MØCHA café interior seating and lighting">
+          </div>
+          <div class="story-img-sub">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500&auto=format&fit=crop&q=80" alt="Friends enjoying drinks at MØCHA">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. "Not Just A Café" Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-shapes"></i> The Third Space</span>
+        <h2 class="section-title">“Not just a café.”</h2>
+        <p class="section-desc">MØCHA adapts to whatever your day looks like. One corner for silence, another for laughter.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card reveal">
+          <div class="pillar-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 class="pillar-title">Study Sessions</h3>
+          <p class="pillar-desc">Quiet corners, generous table space, warm amber lighting, and charging sockets at every single seat.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3 class="pillar-title">Deep Work &amp; Code</h3>
+          <p class="pillar-desc">300+ Mbps symmetrical fiber WiFi, ergonomic seating, and baristas who respect your focus zone.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon"><i class="fa-solid fa-heart"></i></div>
+          <h3 class="pillar-title">First Dates</h3>
+          <p class="pillar-desc">Soft lo-fi soundscapes that eliminate awkward silences, shared cinnamon brioches, and cozy booth corners.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3 class="pillar-title">Creative Collabs</h3>
+          <p class="pillar-desc">Brainstorming reels, editing podcasts, sketching wireframes, and collaborating with fellow creators.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon"><i class="fa-solid fa-user-group"></i></div>
+          <h3 class="pillar-title">Friend Hangouts</h3>
+          <p class="pillar-desc">Communal oak tables, iced matchas, board games, and memories that turn ordinary Tuesdays into favorites.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon"><i class="fa-solid fa-mug-saucer"></i></div>
+          <h3 class="pillar-title">Weekend Unwind</h3>
+          <p class="pillar-desc">Catching up on a paperback book while savoring an almond croissant and watching the rain outside.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Coffee & Food Philosophy -->
+  <section class="section">
+    <div class="container">
+      <div class="story-grid" style="grid-template-columns: 1fr 1fr;">
+        <!-- Coffee Philosophy -->
+        <div class="review-card reveal" style="padding: 3rem;">
+          <div class="pillar-icon" style="background-color: var(--accent-caramel-light); color: var(--accent-caramel);"><i class="fa-solid fa-fire-burner"></i></div>
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Our Coffee Philosophy</h3>
+          <p style="margin-bottom: 1rem; line-height: 1.65;">
+            We work exclusively with high-altitude shade-grown estates in the Western Ghats and Araku Valley. Our roasters preserve the delicate terroir — allowing notes of honeysuckle, bergamot, dark plum, and roasted cocoa to shine.
+          </p>
+          <ul style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.92rem; font-weight: 600; color: var(--text-secondary);">
+            <li><i class="fa-solid fa-circle-check text-accent-sage" style="margin-right: 8px;"></i> 100% Specialty Grade Arabica (84+ Q-Score)</li>
+            <li><i class="fa-solid fa-circle-check text-accent-sage" style="margin-right: 8px;"></i> Freshly roasted within 14 days of brewing</li>
+            <li><i class="fa-solid fa-circle-check text-accent-sage" style="margin-right: 8px;"></i> Dialed-in daily water mineral profile (90 PPM)</li>
+          </ul>
+        </div>
+
+        <!-- Food Philosophy -->
+        <div class="review-card reveal" style="padding: 3rem;">
+          <div class="pillar-icon" style="background-color: var(--accent-sage-light); color: var(--accent-sage);"><i class="fa-solid fa-wheat-awn"></i></div>
+          <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">Our Food Philosophy</h3>
+          <p style="margin-bottom: 1rem; line-height: 1.65;">
+            No frozen premixes or factory sauces. Our sourdough undergoes 36 hours of cold fermentation, our pesto is hand-blended with fresh Genovese basil, and all French viennoiseries are laminated with pure grass-fed butter.
+          </p>
+          <ul style="display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.92rem; font-weight: 600; color: var(--text-secondary);">
+            <li><i class="fa-solid fa-circle-check text-accent-sage" style="margin-right: 8px;"></i> 100% House-made compotes &amp; pestos</li>
+            <li><i class="fa-solid fa-circle-check text-accent-sage" style="margin-right: 8px;"></i> Extensive dairy-free &amp; vegan customization</li>
+            <li><i class="fa-solid fa-circle-check text-accent-sage" style="margin-right: 8px;"></i> Locally sourced artisanal farm ingredients</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Sustainability Pledge -->
+  <section class="section bg-dark">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag" style="background-color: rgba(90, 109, 82, 0.3); color: #B2F2BB; border-color: rgba(90, 109, 82, 0.4);"><i class="fa-solid fa-leaf"></i> Conscious Living</span>
+        <h2 class="section-title" style="color: #FAF7F2;">Our Planet Commitment</h2>
+        <p class="section-desc" style="color: #D4C7BA;">Great coffee shouldn't cost the earth. Here is how we keep our footprint small and meaningful.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card" style="background-color: var(--espresso-800); border-color: rgba(255, 255, 255, 0.1);">
+          <div class="pillar-icon" style="background-color: rgba(255, 255, 255, 0.1); color: #FAF7F2;"><i class="fa-solid fa-bottle-water"></i></div>
+          <h3 class="pillar-title" style="color: #FAF7F2;">BYO Tumbler Perk</h3>
+          <p class="pillar-desc" style="color: #D4C7BA;">Bring your own reusable mug or thermal flask and get an instant 10% discount on all espresso and cold brew orders.</p>
+        </div>
+
+        <div class="pillar-card" style="background-color: var(--espresso-800); border-color: rgba(255, 255, 255, 0.1);">
+          <div class="pillar-icon" style="background-color: rgba(255, 255, 255, 0.1); color: #FAF7F2;"><i class="fa-solid fa-recycle"></i></div>
+          <h3 class="pillar-title" style="color: #FAF7F2;">100% Compostable</h3>
+          <p class="pillar-desc" style="color: #D4C7BA;">All takeaway cups, sugarcane bagasse burger boxes, and birchwood cutleries are 100% biodegradable and plastic-free.</p>
+        </div>
+
+        <div class="pillar-card" style="background-color: var(--espresso-800); border-color: rgba(255, 255, 255, 0.1);">
+          <div class="pillar-icon" style="background-color: rgba(255, 255, 255, 0.1); color: #FAF7F2;"><i class="fa-solid fa-solar-panel"></i></div>
+          <h3 class="pillar-title" style="color: #FAF7F2;">Solar Roasted</h3>
+          <p class="pillar-desc" style="color: #D4C7BA;">Our roasting partner facility runs on 100% solar microgrid arrays, reducing carbon emissions during bean processing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Team Spotlight -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-users"></i> The Humans Behind It</span>
+        <h2 class="section-title">Meet The Crew</h2>
+        <p class="section-desc">The coffee nerds, pastry chefs, and vibe architects who make MØCHA feel like home.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Team 1 -->
+        <div class="review-card text-center reveal" style="padding: 2rem 1.5rem;">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80" alt="Aarohi Roy" style="width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 1.25rem; object-fit: cover; border: 4px solid var(--bg-primary);">
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Aarohi Roy</h3>
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--accent-terracotta); margin-bottom: 0.75rem;">Head Barista &amp; Quality Lead</div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">National Latte Art finalist. Obsessed with Uji matcha extraction ratios and oat milk foams.</p>
+        </div>
+
+        <!-- Team 2 -->
+        <div class="review-card text-center reveal" style="padding: 2rem 1.5rem;">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop&q=80" alt="Devansh Saxena" style="width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 1.25rem; object-fit: cover; border: 4px solid var(--bg-primary);">
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Devansh Saxena</h3>
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--accent-terracotta); margin-bottom: 0.75rem;">Master Roaster</div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">Spends half his year visiting estates in Coorg and Araku. Believes coffee should taste sweet without sugar.</p>
+        </div>
+
+        <!-- Team 3 -->
+        <div class="review-card text-center reveal" style="padding: 2rem 1.5rem;">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&auto=format&fit=crop&q=80" alt="Meera Sen" style="width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 1.25rem; object-fit: cover; border: 4px solid var(--bg-primary);">
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Meera Sen</h3>
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--accent-terracotta); margin-bottom: 0.75rem;">Executive Pastry Chef</div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">Trained in classic French lamination. Wakes up at 4:30 AM every day to ensure warm almond croissants by 7 AM.</p>
+        </div>
+
+        <!-- Team 4 -->
+        <div class="review-card text-center reveal" style="padding: 2rem 1.5rem;">
+          <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=200&auto=format&fit=crop&q=80" alt="Zaid Khan" style="width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 1.25rem; object-fit: cover; border: 4px solid var(--bg-primary);">
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Zaid Khan</h3>
+          <div style="font-size: 0.85rem; font-weight: 700; color: var(--accent-terracotta); margin-bottom: 0.75rem;">Community &amp; Music Curator</div>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">Selects the vinyl records, manages the weekly Spotify playlists, and hosts our open mics and creator meetups.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section text-center">
+    <div class="container container-narrow reveal">
+      <span class="font-handwriting text-accent-terracotta" style="font-size: 2.2rem; display: block; margin-bottom: 0.5rem;">come hangout</span>
+      <h2 class="section-title">Ready for good coffee &amp; better vibes?</h2>
+      <p class="section-desc" style="margin: 0 auto 2.5rem;">Drop by any of our demo hubs in Kanpur, Lucknow, or Delhi.</p>
+      <div class="hero-cta-group" style="justify-content: center;">
+        <a href="locations.html" class="btn btn-primary btn-lg">Explore Locations</a>
+        <a href="menu.html" class="btn btn-secondary btn-lg">View Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-glyph">M</span>
+            <span>MØCHA</span>
+          </a>
+          <p class="footer-tagline">
+            “Good Coffee. Better Vibes.” <br>
+            A fictional specialty café crafted for Gen-Z creators, students, and urban coffee lovers in India.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Digital Menu</a></li>
+            <li><a href="about.html" class="footer-link">Our Story &amp; Philosophy</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Community Events</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Demo Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html" class="footer-link">MØCHA Kanpur (Swaroop Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Lucknow (Gomti Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Delhi (Hauz Khas)</a></li>
+            <li><a href="contact.html" class="footer-link">Table Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">The Secret Menu</h4>
+          <p class="footer-newsletter-text">Subscribe for weekly secret roast drops, playlist updates, and early event passes.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 MØCHA Café Brand. All Rights Reserved.</div>
+        <div class="demo-disclaimer-pill">
+          <i class="fa-solid fa-circle-info"></i> Fictional demo café website crafted for presentation &amp; client portfolio.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Lo-Fi Music Widget -->
+  <div class="floating-music-bar" title="Click to play / pause MØCHA Radio">
+    <div class="music-cover">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="music-info">
+      <span class="music-title">MØCHA Radio • Lo-Fi Espresso</span>
+      <span class="music-status">
+        <span class="wave-bars">
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+        </span>
+        <span class="music-status-text">Playing Vibe</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions-right">
+    <button class="back-to-top-btn" title="Back to top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/919876543210?text=Hey%20MOCHA!%20I'd%20love%20to%20know%20more%20about%20your%20beans" target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Master JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>

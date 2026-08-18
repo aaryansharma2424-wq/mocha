@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MØCHA — Good Coffee. Better Vibes. | Modern Indian Specialty Café</title>
+  <meta name="description" content="MØCHA is an aesthetic specialty café crafted for Gen-Z creators, students, and urban coffee enthusiasts in India. Single-origin roasts, ceremonial matcha, artisanal bakes, and lofi vibes.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 1. Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-mug-hot"></i> <span>Now Brewing: <span class="highlight">Chikmagalur Washed Red Honey</span> Single Origin</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-music"></i> <span>Live Acoustic Night this Friday @ Swaroop Nagar, Kanpur</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-wifi"></i> <span>High-speed 300 Mbps WiFi &amp; power sockets at every booth</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-mug-hot"></i> <span>Now Brewing: <span class="highlight">Chikmagalur Washed Red Honey</span> Single Origin</span></div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Glassmorphic Navbar -->
+  <header class="header-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-glyph">M</span>
+        <span>MØCHA</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <div class="nav-item-dropdown">
+          <a href="menu.html" class="nav-link">Menu <i class="fa-solid fa-chevron-down" style="font-size: 0.7em; margin-left: 3px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="menu.html#coffee" class="dropdown-item"><i class="fa-solid fa-mug-saucer"></i> Specialty Coffee</a>
+            <a href="menu.html#matcha" class="dropdown-item"><i class="fa-solid fa-leaf"></i> Ceremonial Matcha</a>
+            <a href="menu.html#coolers" class="dropdown-item"><i class="fa-solid fa-glass-water"></i> Artisanal Coolers</a>
+            <a href="menu.html#shakes" class="dropdown-item"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</a>
+            <a href="menu.html#bakery" class="dropdown-item"><i class="fa-solid fa-bread-slice"></i> Fresh Bakery</a>
+            <a href="menu.html#food" class="dropdown-item"><i class="fa-solid fa-burger"></i> Comfort Food</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Switch Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="locations.html" class="btn btn-primary btn-sm">
+          <span>Find a Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-glyph">M</span>
+          <span>MØCHA</span>
+        </a>
+        <button class="drawer-close-btn" style="font-size: 1.5rem; color: var(--text-primary);"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link active">Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="menu.html" class="mobile-nav-link">Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link">Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="events.html" class="mobile-nav-link">Events <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="locations.html" class="mobile-nav-link">Locations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div>
+      <a href="menu.html" class="btn btn-accent" style="width: 100%; margin-bottom: 0.75rem;">Explore Full Menu</a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Good Coffee. Better Vibes. IRL.</p>
+    </div>
+  </aside>
+
+  <!-- 3. Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>New Seasonal Drops Just Landed</span>
+          </div>
+          <h1 class="hero-title">
+            Good Coffee. <br>
+            <span class="editorial">Better Vibes.</span>
+          </h1>
+          <p class="hero-subtext">
+            Coffee, conversations, curated playlists and little moments worth staying for. Designed for deep work, messy chats, and main character energy.
+          </p>
+          <div class="hero-cta-group">
+            <a href="menu.html" class="btn btn-primary btn-lg">
+              <span>Explore Menu</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="locations.html" class="btn btn-secondary btn-lg">
+              <span>Find Us</span>
+              <i class="fa-solid fa-location-dot"></i>
+            </a>
+          </div>
+          <div class="hero-social-proof">
+            <div class="avatar-stack">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Customer avatar">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Customer avatar">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80" alt="Customer avatar">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&auto=format&fit=crop&q=80" alt="Customer avatar">
+            </div>
+            <div class="social-proof-text">
+              <strong>Rated 4.9 / 5 Stars</strong>
+              <span>Loved by 25,000+ creators &amp; coffee lovers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media-wrapper reveal">
+          <div class="hero-main-card">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900&auto=format&fit=crop&q=80" alt="MØCHA specialty latte with oat milk art">
+          </div>
+          <!-- Polaroid Sticker Element -->
+          <div class="polaroid-card">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&auto=format&fit=crop&q=80" alt="Aesthetic café interior">
+            <span class="polaroid-caption">table 04 vibes ✨</span>
+          </div>
+          <!-- Floating Badge -->
+          <div class="floating-review-badge">
+            <div class="badge-icon">
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div>
+              <div class="badge-title">100% Arabica</div>
+              <div class="badge-subtitle">Direct Trade Micro-Lots</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Featured Drinks Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-fire"></i> Barista Signatures</span>
+        <h2 class="section-title">Featured Drinks</h2>
+        <p class="section-desc">Hand-pulled espresso meets house-infused syrups, cold foams, and ceremonial matcha from Kyoto.</p>
+      </div>
+
+      <div class="featured-drinks-grid">
+        <!-- Item 1 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge bestseller">Bestseller</span>
+            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=600&auto=format&fit=crop&q=80" alt="Iced Spanish Latte">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Iced Spanish Latte</h3>
+              <span class="drink-price">₹280</span>
+            </div>
+            <p class="drink-desc">Velvety condensed milk, double ristretto shot, chilled oat milk, and a dusting of Ceylon cinnamon.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="font-handwriting text-accent-terracotta">sweet &amp; bold</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge matcha">Matcha Series</span>
+            <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=600&auto=format&fit=crop&q=80" alt="Matcha Cloud">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Matcha Cloud</h3>
+              <span class="drink-price">₹340</span>
+            </div>
+            <p class="drink-desc">Ceremonial grade Uji matcha whisked over chilled vanilla bean milk, crowned with salted cold foam.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="font-handwriting text-accent-sage">silky smooth</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge">18-Hr Drip</span>
+            <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=600&auto=format&fit=crop&q=80" alt="Caramel Cold Brew">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Caramel Cold Brew</h3>
+              <span class="drink-price">₹290</span>
+            </div>
+            <p class="drink-desc">Slow-steeped Chikmagalur estate beans with smoked sea salt caramel drizzle and sweet cream top.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="font-handwriting text-accent-caramel">high caffeine</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge matcha">Viral Hit</span>
+            <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600&auto=format&fit=crop&q=80" alt="Strawberry Matcha">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Strawberry Matcha</h3>
+              <span class="drink-price">₹320</span>
+            </div>
+            <p class="drink-desc">Muddled fresh Mahabaleshwar strawberry puree, creamy almond milk, and vibrant iced green tea float.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="font-handwriting text-accent-sage">instagram fave</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge">Decadent</span>
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80" alt="Signature Mocha Frappe">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Mocha Frappe</h3>
+              <span class="drink-price">₹310</span>
+            </div>
+            <p class="drink-desc">54% Belgian dark chocolate ganache blended with double espresso, fresh milk, and roasted cacao nibs.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="font-handwriting text-accent-terracotta">rich chocolate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: 3.5rem;">
+        <a href="menu.html" class="btn btn-primary btn-lg">
+          <span>View All 30+ Menu Items</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. The MØCHA Experience (4 Pillars) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-heart"></i> Why People Stay</span>
+        <h2 class="section-title">The MØCHA Experience</h2>
+        <p class="section-desc">More than coffee in a cup — it's the rhythm, the people, the space, and the feeling you get when you step inside.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <!-- Pillar 1 -->
+        <div class="pillar-card reveal">
+          <span class="pillar-num">01</span>
+          <div class="pillar-icon"><i class="fa-solid fa-mug-hot"></i></div>
+          <h3 class="pillar-title">Ethical Coffee</h3>
+          <p class="pillar-desc">Single-origin micro-lots directly sourced from shade-grown estates in Araku Valley and Chikmagalur, roasted in small batches.</p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="pillar-card reveal">
+          <span class="pillar-num">02</span>
+          <div class="pillar-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+          <h3 class="pillar-title">Artisan Food</h3>
+          <p class="pillar-desc">Slow-fermented sourdough, flaky French butter viennoiserie baked fresh at 6 AM, and elevated Gen-Z comfort sandwiches.</p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="pillar-card reveal">
+          <span class="pillar-num">03</span>
+          <div class="pillar-icon"><i class="fa-solid fa-headphones"></i></div>
+          <h3 class="pillar-title">Curated Soundscapes</h3>
+          <p class="pillar-desc">No random radio noise. Handpicked lo-fi beats, indie pop, and soulful acoustics calibrated for focus and late-night talks.</p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="pillar-card reveal">
+          <span class="pillar-num">04</span>
+          <div class="pillar-icon"><i class="fa-solid fa-people-group"></i></div>
+          <h3 class="pillar-title">Real Community</h3>
+          <p class="pillar-desc">From open mic poetry to developer meetups and board game tournaments, MØCHA is where urban tribes connect IRL.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Best Sellers Section -->
+  <section class="section bg-tertiary">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-star"></i> Crowd Favourites</span>
+        <h2 class="section-title">Most Ordered This Week</h2>
+        <p class="section-desc">The staples our regulars swear by — from morning caffeine fixes to post-class study bites.</p>
+      </div>
+
+      <div class="featured-drinks-grid">
+        <!-- Best Seller 1 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge bestseller">Chef's Special</span>
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&auto=format&fit=crop&q=80" alt="Avocado Dukkah Toast">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Smashed Avocado Toast</h3>
+              <span class="drink-price">₹340</span>
+            </div>
+            <p class="drink-desc">Toasted sourdough, fresh Hass avocado, Egyptian dukkah spice, feta crumble, and pomegranate pearls.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="mini-tag">100% Organic</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Best Seller 2 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge">Warm &amp; Flaky</span>
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&auto=format&fit=crop&q=80" alt="Almond Frangipane Croissant">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Almond Croissant</h3>
+              <span class="drink-price">₹240</span>
+            </div>
+            <p class="drink-desc">Twice-baked butter croissant loaded with rich almond frangipane cream and toasted sliced almonds.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="mini-tag">Fresh Daily</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Best Seller 3 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge bestseller">Comfort Pick</span>
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&auto=format&fit=crop&q=80" alt="Truffle Pesto Grilled Panini">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Truffle Pesto Panini</h3>
+              <span class="drink-price">₹320</span>
+            </div>
+            <p class="drink-desc">House basil pesto, fresh bocconcini mozzarella, sun-dried tomatoes, and a delicate white truffle glaze.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="mini-tag">Crispy Crust</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Best Seller 4 -->
+        <div class="drink-card reveal">
+          <div class="drink-media">
+            <span class="drink-pill-badge">Sweet Tooth</span>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&auto=format&fit=crop&q=80" alt="Cinnamon Roll with Cream Cheese">
+          </div>
+          <div class="drink-body">
+            <div class="drink-header">
+              <h3 class="drink-title">Glazed Cinnamon Roll</h3>
+              <span class="drink-price">₹210</span>
+            </div>
+            <p class="drink-desc">Warm brioche spiral laced with Saigon cinnamon brown sugar and smothered in vanilla cream cheese glaze.</p>
+            <div class="drink-footer">
+              <span class="veg-indicator" title="Vegetarian"></span>
+              <span class="mini-tag">Best With Espresso</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. About MØCHA Editorial Snippet -->
+  <section class="section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-media reveal">
+          <div class="story-img-main">
+            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=900&auto=format&fit=crop&q=80" alt="Students and creators studying at MØCHA café">
+          </div>
+          <div class="story-img-sub">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&auto=format&fit=crop&q=80" alt="Barista pulling an espresso shot">
+          </div>
+        </div>
+
+        <div class="story-content reveal">
+          <span class="section-tag"><i class="fa-solid fa-sparkles"></i> Our Story</span>
+          <h2>Not just a café. <br><span class="font-serif">A third space for your mind.</span></h2>
+          <p>
+            MØCHA started with a very simple annoyance: coffee chains were either sterile and corporate, or crowded and intimidating. We wanted something different — warm lighting, honest coffee, warm sourdough, plugs at every seat, and a playlist that doesn't suck.
+          </p>
+          <div class="quote-highlight">
+            “Come for the coffee. Stay because the playlist is good and nobody tells you to pack your laptop.”
+          </div>
+          <p>
+            Whether you are prepping for semester exams, editing a video timeline, having an awkward first date, or catching up on college gossip — this corner was built for you.
+          </p>
+          <div style="margin-top: 2rem;">
+            <a href="about.html" class="btn btn-secondary">
+              <span>Read Our Full Story</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Vibe Section (Full Width Atmospheric Banner) -->
+  <section class="vibe-banner" style="background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1600&auto=format&fit=crop&q=80');">
+    <div class="vibe-content reveal">
+      <div class="vibe-subtitle">IRL aesthetic experience</div>
+      <h2 class="vibe-headline">“Your new favourite corner of the internet — but in real life.”</h2>
+      <p class="vibe-desc">Warm cedar wood, soft linen curtains, ambient indie tunes, and the aroma of freshly ground Arabica beans at 11 PM.</p>
+      <div class="hero-cta-group" style="justify-content: center; margin-bottom: 0;">
+        <a href="gallery.html" class="btn btn-light btn-lg">
+          <span>Explore Photo Gallery</span>
+          <i class="fa-solid fa-images"></i>
+        </a>
+        <a href="events.html" class="btn btn-accent btn-lg">
+          <span>Join Upcoming Events</span>
+          <i class="fa-solid fa-calendar-star"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Gen-Z Customer Testimonials -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-comment-dots"></i> Real Talk</span>
+        <h2 class="section-title">What The Regulars Say</h2>
+        <p class="section-desc">No paid influencer jargon. Just honest reviews from the students, freelancers, and caffeine addicts who live here.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card reveal">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">“Finished my entire final year UI thesis here while surviving on Strawberry Matcha and Truffle Fries. The staff never rushes you, and the WiFi is stupidly fast.”</p>
+          </div>
+          <div>
+            <span class="review-tag">Ordered: Strawberry Matcha</span>
+            <div class="review-author">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Ananya Verma">
+              <div>
+                <div class="author-name">Ananya Verma</div>
+                <div class="author-handle">@ananya_designs • Kanpur Regular</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card reveal">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">“Their Spanish Latte literally cured my burnout. Plus their Open Mic nights have unhinged, wholesome talent. Easily the most aesthetic café in North India.”</p>
+          </div>
+          <div>
+            <span class="review-tag">Ordered: Iced Spanish Latte</span>
+            <div class="review-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Kabir Mehta">
+              <div>
+                <div class="author-name">Kabir Mehta</div>
+                <div class="author-handle">@kabirbeats • Indie Musician</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card reveal">
+          <div>
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">“Main character energy, served daily. Take your friends, order the Basque Cheesecake, and stay until closing. The playlist curator deserves a raise.”</p>
+          </div>
+          <div>
+            <span class="review-tag">Ordered: Matcha Cloud + Cheesecake</span>
+            <div class="review-author">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80" alt="Rhea Sen">
+              <div>
+                <div class="author-name">Rhea Sen</div>
+                <div class="author-handle">@rheas_diary • Content Creator</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Instagram-Style Feed Grid -->
+  <section class="section" style="padding-bottom: 3rem;">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2.5rem; flex-wrap: wrap; gap: 1rem;" class="reveal">
+        <div>
+          <span class="section-tag"><i class="fa-brands fa-instagram"></i> Tag Us @mocha.irl</span>
+          <h2 class="section-title" style="margin-bottom: 0;">Captured on 35mm &amp; iPhone</h2>
+        </div>
+        <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Follow on Instagram</span>
+        </a>
+      </div>
+
+      <div class="insta-grid reveal">
+        <div class="insta-post">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&auto=format&fit=crop&q=80" alt="Espresso setup">
+          <div class="insta-overlay">
+            <span class="insta-stat"><i class="fa-solid fa-heart"></i> 1.2k</span>
+            <span class="insta-stat"><i class="fa-solid fa-comment"></i> 84</span>
+          </div>
+        </div>
+        <div class="insta-post">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&auto=format&fit=crop&q=80" alt="Café aesthetic table">
+          <div class="insta-overlay">
+            <span class="insta-stat"><i class="fa-solid fa-heart"></i> 2.4k</span>
+            <span class="insta-stat"><i class="fa-solid fa-comment"></i> 142</span>
+          </div>
+        </div>
+        <div class="insta-post">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500&auto=format&fit=crop&q=80" alt="Matcha drink">
+          <div class="insta-overlay">
+            <span class="insta-stat"><i class="fa-solid fa-heart"></i> 980</span>
+            <span class="insta-stat"><i class="fa-solid fa-comment"></i> 63</span>
+          </div>
+        </div>
+        <div class="insta-post">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=500&auto=format&fit=crop&q=80" alt="Friends laughing at café">
+          <div class="insta-overlay">
+            <span class="insta-stat"><i class="fa-solid fa-heart"></i> 3.1k</span>
+            <span class="insta-stat"><i class="fa-solid fa-comment"></i> 210</span>
+          </div>
+        </div>
+        <div class="insta-post">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&auto=format&fit=crop&q=80" alt="Iced cold brew drip">
+          <div class="insta-overlay">
+            <span class="insta-stat"><i class="fa-solid fa-heart"></i> 1.8k</span>
+            <span class="insta-stat"><i class="fa-solid fa-comment"></i> 99</span>
+          </div>
+        </div>
+        <div class="insta-post">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&auto=format&fit=crop&q=80" alt="Pastries and cake">
+          <div class="insta-overlay">
+            <span class="insta-stat"><i class="fa-solid fa-heart"></i> 4.2k</span>
+            <span class="insta-stat"><i class="fa-solid fa-comment"></i> 315</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Events Preview Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3.5rem; flex-wrap: wrap; gap: 1rem;" class="reveal">
+        <div>
+          <span class="section-tag"><i class="fa-solid fa-calendar-days"></i> What's Happening</span>
+          <h2 class="section-title" style="margin-bottom: 0;">Community Lineup</h2>
+        </div>
+        <a href="events.html" class="btn btn-primary btn-sm">
+          <span>View Full Calendar</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="events-grid">
+        <!-- Event 1 -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">22</div>
+              <div class="event-date-month">Aug</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&auto=format&fit=crop&q=80" alt="Open mic night stage">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 7:30 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Kanpur Hub</span>
+            </div>
+            <h3 class="event-title">Open Mic Poetry &amp; Acoustic</h3>
+            <div class="event-quote">“Bring your voice. We'll bring the coffee.”</div>
+            <p class="event-desc">An intimate stage for raw poetry, indie singer-songwriters, and storytellers. Free entry with any coffee order.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot filling-fast"></span> 6 spots left</span>
+              <a href="events.html" class="btn btn-accent btn-sm">Book Spot</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">26</div>
+              <div class="event-date-month">Aug</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600&auto=format&fit=crop&q=80" alt="Board game night table">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 6:00 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Lucknow Hub</span>
+            </div>
+            <h3 class="event-title">Board Game Championship</h3>
+            <div class="event-quote">“Competitive friendships encouraged.”</div>
+            <p class="event-desc">Catan, Secret Hitler, Splendor, and Codenames. Come solo or bring your squad for a lively evening of strategy.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot open"></span> Open RSVP</span>
+              <a href="events.html" class="btn btn-accent btn-sm">Book Spot</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">29</div>
+              <div class="event-date-month">Aug</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&auto=format&fit=crop&q=80" alt="Art and painting workshop">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 4:00 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Delhi Hub</span>
+            </div>
+            <h3 class="event-title">Art &amp; Coffee Masterclass</h3>
+            <div class="event-quote">“Paint something. Sip something.”</div>
+            <p class="event-desc">All canvas and acrylic materials supplied. Guided by local visual artists while you enjoy complimentary iced lattes.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot filling-fast"></span> 4 spots left</span>
+              <a href="events.html" class="btn btn-accent btn-sm">Book Spot</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Final CTA Section -->
+  <section class="section text-center" style="background-color: var(--bg-primary); border-top: 1px solid var(--border-subtle);">
+    <div class="container container-narrow reveal">
+      <span class="font-handwriting text-accent-terracotta" style="font-size: 2.2rem; display: block; margin-bottom: 0.5rem;">the kettle is hot</span>
+      <h2 class="section-title" style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 1.5rem;">See you over coffee?</h2>
+      <p class="section-desc" style="max-width: 580px; margin: 0 auto 2.5rem;">
+        Walk in anytime. No pretentious dress codes, no rushing out. Just pure single-origin caffeine and honest vibes.
+      </p>
+      <div class="hero-cta-group" style="justify-content: center;">
+        <a href="menu.html" class="btn btn-primary btn-lg">
+          <span>View Full Menu</span>
+          <i class="fa-solid fa-utensils"></i>
+        </a>
+        <a href="locations.html" class="btn btn-secondary btn-lg">
+          <span>Get Directions</span>
+          <i class="fa-solid fa-diamond-turn-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Col -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-glyph">M</span>
+            <span>MØCHA</span>
+          </a>
+          <p class="footer-tagline">
+            “Good Coffee. Better Vibes.” <br>
+            A fictional specialty café crafted for Gen-Z creators, students, and urban coffee lovers in India.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Digital Menu</a></li>
+            <li><a href="about.html" class="footer-link">Our Story &amp; Philosophy</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Community Events</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Locations -->
+        <div>
+          <h4 class="footer-col-title">Demo Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html" class="footer-link">MØCHA Kanpur (Swaroop Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Lucknow (Gomti Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Delhi (Hauz Khas)</a></li>
+            <li><a href="contact.html" class="footer-link">Table Reservations</a></li>
+            <li><a href="contact.html" class="footer-link">Creator Collabs</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Newsletter -->
+        <div>
+          <h4 class="footer-col-title">The Secret Menu</h4>
+          <p class="footer-newsletter-text">Subscribe for weekly secret roast drops, playlist updates, and early event passes.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 MØCHA Café Brand. All Rights Reserved.</div>
+        <div class="demo-disclaimer-pill">
+          <i class="fa-solid fa-circle-info"></i> Fictional demo café website crafted for presentation &amp; client portfolio.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Lo-Fi Music Widget -->
+  <div class="floating-music-bar" title="Click to play / pause MØCHA Radio">
+    <div class="music-cover">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="music-info">
+      <span class="music-title">MØCHA Radio • Lo-Fi Espresso</span>
+      <span class="music-status">
+        <span class="wave-bars">
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+        </span>
+        <span class="music-status-text">Playing Vibe</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons (Right) -->
+  <div class="floating-actions-right">
+    <button class="back-to-top-btn" title="Back to top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/919876543210?text=Hey%20MOCHA!%20I'd%20like%20to%20know%20more%20about%20today's%20specials" target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Chat with MØCHA on WhatsApp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Master JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>

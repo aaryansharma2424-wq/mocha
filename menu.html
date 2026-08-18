@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Menu — MØCHA | Specialty Coffee, Ceremonial Matcha &amp; Artisan Bakes</title>
+  <meta name="description" content="Explore the digital menu of MØCHA. From slow-drip cold brews and ceremonial Kyoto matcha to flaky French croissants and sourdough toasties.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-mug-hot"></i> <span>Now Brewing: <span class="highlight">Chikmagalur Washed Red Honey</span> Single Origin</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-cookie-bite"></i> <span>Fresh Batch of Almond Croissants out of the oven at 11:30 AM &amp; 4:30 PM</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="header-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-glyph">M</span>
+        <span>MØCHA</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <div class="nav-item-dropdown">
+          <a href="menu.html" class="nav-link active">Menu <i class="fa-solid fa-chevron-down" style="font-size: 0.7em; margin-left: 3px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="menu.html#coffee" class="dropdown-item"><i class="fa-solid fa-mug-saucer"></i> Specialty Coffee</a>
+            <a href="menu.html#matcha" class="dropdown-item"><i class="fa-solid fa-leaf"></i> Ceremonial Matcha</a>
+            <a href="menu.html#coolers" class="dropdown-item"><i class="fa-solid fa-glass-water"></i> Artisanal Coolers</a>
+            <a href="menu.html#shakes" class="dropdown-item"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</a>
+            <a href="menu.html#bakery" class="dropdown-item"><i class="fa-solid fa-bread-slice"></i> Fresh Bakery</a>
+            <a href="menu.html#food" class="dropdown-item"><i class="fa-solid fa-burger"></i> Comfort Food</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Switch Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="locations.html" class="btn btn-primary btn-sm">
+          <span>Find a Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-glyph">M</span>
+          <span>MØCHA</span>
+        </a>
+        <button class="drawer-close-btn" style="font-size: 1.5rem; color: var(--text-primary);"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="menu.html" class="mobile-nav-link active">Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link">Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="events.html" class="mobile-nav-link">Events <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="locations.html" class="mobile-nav-link">Locations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div>
+      <a href="locations.html" class="btn btn-accent" style="width: 100%; margin-bottom: 0.75rem;">Visit MØCHA Hub</a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Good Coffee. Better Vibes. IRL.</p>
+    </div>
+  </aside>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+        <span>Digital Menu</span>
+      </div>
+      <h1 class="page-hero-title">The Tasting Board</h1>
+      <p class="page-hero-subtitle">
+        Curated sips and artisanal bites made with obsessive craft, plant-based options, and zero pretentiousness.
+      </p>
+    </div>
+  </section>
+
+  <!-- Menu App Container -->
+  <section class="section" style="padding-top: 3.5rem;">
+    <div class="container menu-container">
+      
+      <!-- Search & Dietary Bar -->
+      <div class="menu-controls">
+        <div class="search-filter-bar">
+          <div class="menu-search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="menuSearchInput" placeholder="Search drinks, ingredients, flavor notes (e.g. 'Matcha', 'Vanilla', 'Croissant')...">
+          </div>
+
+          <div class="dietary-filters">
+            <button class="dietary-btn active" data-diet="all">All Items</button>
+            <button class="dietary-btn" data-diet="veg"><i class="fa-solid fa-leaf"></i> Veg Only</button>
+            <button class="dietary-btn" data-diet="vegan">🌱 100% Vegan</button>
+            <button class="dietary-btn" data-diet="bestseller">🔥 Bestsellers</button>
+            <button class="dietary-btn" data-diet="new">✨ New Drops</button>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs">
+          <button class="category-tab-btn active" data-filter="all"><i class="fa-solid fa-border-all"></i> All Categories</button>
+          <button class="category-tab-btn" data-filter="coffee"><i class="fa-solid fa-mug-hot"></i> Coffee</button>
+          <button class="category-tab-btn" data-filter="matcha"><i class="fa-solid fa-leaf"></i> Matcha</button>
+          <button class="category-tab-btn" data-filter="coolers"><i class="fa-solid fa-glass-water"></i> Coolers</button>
+          <button class="category-tab-btn" data-filter="shakes"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</button>
+          <button class="category-tab-btn" data-filter="bakery"><i class="fa-solid fa-bread-slice"></i> Bakery</button>
+          <button class="category-tab-btn" data-filter="food"><i class="fa-solid fa-utensils"></i> Comfort Food</button>
+        </div>
+      </div>
+
+      <!-- Category 1: Coffee -->
+      <div class="menu-category-section" id="coffee" data-category="coffee">
+        <div class="menu-category-header">
+          <h2 class="menu-category-title">Specialty Coffee</h2>
+          <span class="menu-category-count">100% Arabica Micro-Lots</span>
+        </div>
+        <div class="menu-items-grid">
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coffee" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=200&auto=format&fit=crop&q=80" alt="Iced Spanish Latte">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Iced Spanish Latte</h3>
+                  <span class="item-price">₹280</span>
+                </div>
+                <p class="item-snippet">Double ristretto, condensed milk, chilled oat milk &amp; Ceylon cinnamon.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Bestseller</span>
+                <span class="mini-tag">Medium Roast</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coffee" data-dietary="veg vegan">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=200&auto=format&fit=crop&q=80" alt="18-Hr Cold Brew">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">18-Hr Nitro Cold Brew</h3>
+                  <span class="item-price">₹260</span>
+                </div>
+                <p class="item-snippet">Slow-steeped Chikmagalur estate beans infused with nitrogen for a silky Guinness-like head.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Vegan</span>
+                <span class="mini-tag">Zero Sugar</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coffee" data-dietary="veg">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=200&auto=format&fit=crop&q=80" alt="Classic Cappuccino">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Classic Cappuccino</h3>
+                  <span class="item-price">₹240</span>
+                </div>
+                <p class="item-snippet">Equal parts espresso, steamed whole milk, and micro-foam with latte art.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Comfort Classic</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coffee" data-dietary="veg vegan">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=200&auto=format&fit=crop&q=80" alt="Double Espresso">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Doppio Espresso</h3>
+                  <span class="item-price">₹180</span>
+                </div>
+                <p class="item-snippet">Extracted at 9 bars of pressure. Notes of dark cacao, roasted hazelnut and stone fruit.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Vegan</span>
+                <span class="mini-tag">Pure Origin</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coffee" data-dietary="veg vegan">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1509785307050-d4066910ec1e?w=200&auto=format&fit=crop&q=80" alt="Americano">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Long Black / Americano</h3>
+                  <span class="item-price">₹210</span>
+                </div>
+                <p class="item-snippet">Double espresso shot poured over hot or iced filtered spring water.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coffee" data-dietary="veg new">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=200&auto=format&fit=crop&q=80" alt="Pistachio Rose Latte">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Pistachio Rose Latte</h3>
+                  <span class="item-price">₹310</span>
+                </div>
+                <p class="item-snippet">Sicilian pistachio cream, aromatic Kannauj rose water mist, espresso and steamed oat milk.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">New Drop</span>
+                <span class="mini-tag">Nutty &amp; Floral</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 2: Matcha -->
+      <div class="menu-category-section" id="matcha" data-category="matcha">
+        <div class="menu-category-header">
+          <h2 class="menu-category-title">Ceremonial Matcha</h2>
+          <span class="menu-category-count">100% Ceremonial Uji, Kyoto</span>
+        </div>
+        <div class="menu-items-grid">
+          <!-- Item -->
+          <div class="menu-item-card" data-category="matcha" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=200&auto=format&fit=crop&q=80" alt="Matcha Cloud">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Matcha Cloud</h3>
+                  <span class="item-price">₹340</span>
+                </div>
+                <p class="item-snippet">Ceremonial matcha, vanilla bean oat milk, and sea salt sweet foam float.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Bestseller</span>
+                <span class="mini-tag">L-Theanine Rich</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="matcha" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=200&auto=format&fit=crop&q=80" alt="Strawberry Iced Matcha">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Strawberry Iced Matcha</h3>
+                  <span class="item-price">₹320</span>
+                </div>
+                <p class="item-snippet">Hand-crushed Mahabaleshwar strawberries, almond milk, and Kyoto green tea.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Viral Hit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="matcha" data-dietary="veg vegan">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?w=200&auto=format&fit=crop&q=80" alt="Classic Ceremonial Latte">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Classic Ceremonial Matcha</h3>
+                  <span class="item-price">₹290</span>
+                </div>
+                <p class="item-snippet">Traditional bamboo-whisked green tea with warm or iced oat milk and a touch of agave.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Vegan</span>
+                <span class="mini-tag">Unsweetened Avail.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="matcha" data-dietary="veg new">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1556881286-fc6915169721?w=200&auto=format&fit=crop&q=80" alt="Mango Matcha Spritz">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Alphonso Matcha Tonic</h3>
+                  <span class="item-price">₹330</span>
+                </div>
+                <p class="item-snippet">Alphonso mango nectar, botanical tonic bubbles, and a double shot of bright matcha.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Seasonal</span>
+                <span class="mini-tag">Sparkling</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 3: Coolers -->
+      <div class="menu-category-section" id="coolers" data-category="coolers">
+        <div class="menu-category-header">
+          <h2 class="menu-category-title">Artisanal Coolers</h2>
+          <span class="menu-category-count">Zero Artificial Syrups</span>
+        </div>
+        <div class="menu-items-grid">
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coolers" data-dietary="veg vegan bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=200&auto=format&fit=crop&q=80" alt="Wild Berry Fizz">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Wild Berry Fizz</h3>
+                  <span class="item-price">₹220</span>
+                </div>
+                <p class="item-snippet">Macerated blueberries, raspberries, fresh lime, rosemary sprig, and sparkling soda.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Refreshing</span>
+                <span class="mini-tag">Vegan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coolers" data-dietary="veg vegan">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200&auto=format&fit=crop&q=80" alt="Peach Iced Tea">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Slow-Brewed Peach Iced Tea</h3>
+                  <span class="item-price">₹230</span>
+                </div>
+                <p class="item-snippet">Nilgiri black tea infused for 12 hours with fresh yellow peach nectar and mint.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Low Calorie</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="coolers" data-dietary="veg vegan">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1546173159-315724a31696?w=200&auto=format&fit=crop&q=80" alt="Lychee Rose Cooler">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Lychee Rose Fizz</h3>
+                  <span class="item-price">₹240</span>
+                </div>
+                <p class="item-snippet">Muzaffarpur whole lychees, organic rose petal syrup, chia seeds, and citrus zest.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Floral</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 4: Shakes & Frappes -->
+      <div class="menu-category-section" id="shakes" data-category="shakes">
+        <div class="menu-category-header">
+          <h2 class="menu-category-title">Shakes &amp; Frappes</h2>
+          <span class="menu-category-count">Decadent Blends &amp; Gelato Bases</span>
+        </div>
+        <div class="menu-items-grid">
+          <!-- Item -->
+          <div class="menu-item-card" data-category="shakes" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=200&auto=format&fit=crop&q=80" alt="Signature Mocha Frappe">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Signature Mocha Frappe</h3>
+                  <span class="item-price">₹310</span>
+                </div>
+                <p class="item-snippet">Dark Belgian chocolate ganache, espresso shot, whipped cream, and roasted cocoa nibs.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Bestseller</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="shakes" data-dietary="veg">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=200&auto=format&fit=crop&q=80" alt="Lotus Biscoff Dream">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Biscoff Dream Shake</h3>
+                  <span class="item-price">₹330</span>
+                </div>
+                <p class="item-snippet">Caramelized biscuit spread, vanilla bean gelato, malted milk, and crunchy Biscoff crumble.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Super Rich</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="shakes" data-dietary="veg">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=200&auto=format&fit=crop&q=80" alt="Hazelnut Silk Shake">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Nutella Hazelnut Silk</h3>
+                  <span class="item-price">₹320</span>
+                </div>
+                <p class="item-snippet">Italian hazelnut butter, cocoa drizzle, roasted nuts, and chocolate fudge ripple.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Decadent</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 5: Bakery -->
+      <div class="menu-category-section" id="bakery" data-category="bakery">
+        <div class="menu-category-header">
+          <h2 class="menu-category-title">Fresh Bakery &amp; Viennoiserie</h2>
+          <span class="menu-category-count">Baked In-House Daily at 6 AM</span>
+        </div>
+        <div class="menu-items-grid">
+          <!-- Item -->
+          <div class="menu-item-card" data-category="bakery" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=200&auto=format&fit=crop&q=80" alt="Almond Croissant">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Almond Frangipane Croissant</h3>
+                  <span class="item-price">₹240</span>
+                </div>
+                <p class="item-snippet">Twice-baked French butter croissant filled with almond cream and sliced nuts.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Bestseller</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="bakery" data-dietary="veg">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?w=200&auto=format&fit=crop&q=80" alt="Butter Croissant">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Classic French Butter Croissant</h3>
+                  <span class="item-price">₹190</span>
+                </div>
+                <p class="item-snippet">27 layers of flaky, golden, caramelized butter pastry.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Warm &amp; Flaky</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="bakery" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=200&auto=format&fit=crop&q=80" alt="Cinnamon Roll">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Glazed Cinnamon Brioche</h3>
+                  <span class="item-price">₹210</span>
+                </div>
+                <p class="item-snippet">Saigon cinnamon swirl topped with melted vanilla cream cheese frosting.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Comfort Food</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="bakery" data-dietary="veg new">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=200&auto=format&fit=crop&q=80" alt="Basque Burnt Cheesecake">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Basque Burnt Cheesecake</h3>
+                  <span class="item-price">₹280</span>
+                </div>
+                <p class="item-snippet">Caramelized dark crust with an ultra-creamy, molten vanilla center.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Chef's Signature</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category 6: Food -->
+      <div class="menu-category-section" id="food" data-category="food">
+        <div class="menu-category-header">
+          <h2 class="menu-category-title">Artisan Comfort Food</h2>
+          <span class="menu-category-count">Sourdough Paninis &amp; Savory Bites</span>
+        </div>
+        <div class="menu-items-grid">
+          <!-- Item -->
+          <div class="menu-item-card" data-category="food" data-dietary="veg bestseller">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200&auto=format&fit=crop&q=80" alt="Avocado Toast">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Smashed Avocado &amp; Dukkah Toast</h3>
+                  <span class="item-price">₹340</span>
+                </div>
+                <p class="item-snippet">Country sourdough, Hass avocado, Danish feta, chili flakes, and toasted dukkah.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Bestseller</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="food" data-dietary="veg">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=200&auto=format&fit=crop&q=80" alt="Truffle Pesto Panini">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Truffle Pesto Panini</h3>
+                  <span class="item-price">₹320</span>
+                </div>
+                <p class="item-snippet">Bocconcini mozzarella, sun-dried tomatoes, basil walnut pesto, and truffle oil.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Hot Pressed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="food" data-dietary="veg">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200&auto=format&fit=crop&q=80" alt="Peri Peri Fries">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Truffle Parmesan Loaded Fries</h3>
+                  <span class="item-price">₹260</span>
+                </div>
+                <p class="item-snippet">Crispy double-cooked potato wedges with peri-peri seasoning and garlic dip.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Squad Share</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="menu-item-card" data-category="food" data-dietary="veg new">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1509722747041-616f39b57569?w=200&auto=format&fit=crop&q=80" alt="Spiced Paneer Brioche Panini">
+            <div class="item-info">
+              <div>
+                <div class="item-meta-top">
+                  <h3 class="item-name">Smoked Paneer Panini</h3>
+                  <span class="item-price">₹280</span>
+                </div>
+                <p class="item-snippet">Tandoori-spiced malai paneer cubes, pickled red onions, mint emulsion on toasted brioche.</p>
+              </div>
+              <div class="item-tags">
+                <span class="veg-indicator"></span>
+                <span class="mini-tag">Indian Twist</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Item Customization Modal -->
+  <div class="modal-overlay" id="itemModal">
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div style="display: flex; gap: 1.5rem; margin-bottom: 1.5rem; align-items: center;">
+        <img id="modalItemImg" src="" alt="Menu Item" style="width: 90px; height: 90px; border-radius: var(--radius-md); object-fit: cover;">
+        <div>
+          <h3 id="modalItemTitle" style="font-size: 1.4rem; font-weight: 800; margin-bottom: 0.25rem;">Drink Name</h3>
+          <span id="modalItemPrice" style="font-size: 1.25rem; font-weight: 800; color: var(--accent-terracotta);">₹280</span>
+        </div>
+      </div>
+
+      <p id="modalItemDesc" style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.5;">
+        Item description goes here.
+      </p>
+
+      <form onsubmit="event.preventDefault();">
+        <!-- Milk Customization -->
+        <div class="form-group">
+          <label class="form-label">Milk Preference</label>
+          <select class="form-control" style="background-color: var(--bg-secondary);">
+            <option>Creamy Oat Milk (Oatly) — Recommended (+₹40)</option>
+            <option>Silk Almond Milk (+₹40)</option>
+            <option>Organic Soy Milk (+₹30)</option>
+            <option>Fresh Whole Dairy Milk (Default)</option>
+          </select>
+        </div>
+
+        <!-- Sweetness -->
+        <div class="form-group">
+          <label class="form-label">Sweetness Level</label>
+          <div style="display: flex; gap: 0.5rem;">
+            <button type="button" class="dietary-btn" style="flex: 1;">Unsweetened</button>
+            <button type="button" class="dietary-btn active" style="flex: 1;">Normal (50%)</button>
+            <button type="button" class="dietary-btn" style="flex: 1;">Sweet (100%)</button>
+          </div>
+        </div>
+
+        <!-- Ice Preference -->
+        <div class="form-group" style="margin-bottom: 2rem;">
+          <label class="form-label">Temperature &amp; Ice</label>
+          <select class="form-control" style="background-color: var(--bg-secondary);">
+            <option>Iced — Regular Crisp Ice</option>
+            <option>Iced — Light Ice</option>
+            <option>Hot &amp; Steamed (65°C)</option>
+          </select>
+        </div>
+
+        <button type="button" id="modalAddBtn" class="btn btn-primary" style="width: 100%; padding: 1rem;">
+          <i class="fa-solid fa-plus"></i> Add to Tasting Tray
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-glyph">M</span>
+            <span>MØCHA</span>
+          </a>
+          <p class="footer-tagline">
+            “Good Coffee. Better Vibes.” <br>
+            A fictional specialty café crafted for Gen-Z creators, students, and urban coffee lovers in India.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Digital Menu</a></li>
+            <li><a href="about.html" class="footer-link">Our Story &amp; Philosophy</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Community Events</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Demo Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html" class="footer-link">MØCHA Kanpur (Swaroop Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Lucknow (Gomti Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Delhi (Hauz Khas)</a></li>
+            <li><a href="contact.html" class="footer-link">Table Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">The Secret Menu</h4>
+          <p class="footer-newsletter-text">Subscribe for weekly secret roast drops, playlist updates, and early event passes.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 MØCHA Café Brand. All Rights Reserved.</div>
+        <div class="demo-disclaimer-pill">
+          <i class="fa-solid fa-circle-info"></i> Fictional demo café website crafted for presentation &amp; client portfolio.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Lo-Fi Music Widget -->
+  <div class="floating-music-bar" title="Click to play / pause MØCHA Radio">
+    <div class="music-cover">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="music-info">
+      <span class="music-title">MØCHA Radio • Lo-Fi Espresso</span>
+      <span class="music-status">
+        <span class="wave-bars">
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+        </span>
+        <span class="music-status-text">Playing Vibe</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions-right">
+    <button class="back-to-top-btn" title="Back to top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/919876543210?text=Hey%20MOCHA!%20Can%20I%20order%20ahead%20for%20pickup?" target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Master JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>

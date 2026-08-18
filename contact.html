@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Reservations — MØCHA | Say Hello Over Coffee</title>
+  <meta name="description" content="Get in touch with MØCHA. Reserve a table, book a private event space, propose creator collaborations, or check out our FAQ.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><i class="fa-solid fa-bolt"></i> <span>Table reservations available for groups of 4 or more across all hubs</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-handshake"></i> <span>Creator &amp; Brand collaborations open for Fall 2026</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-bolt"></i> <span>Table reservations available for groups of 4 or more across all hubs</span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="header-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-glyph">M</span>
+        <span>MØCHA</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <div class="nav-item-dropdown">
+          <a href="menu.html" class="nav-link">Menu <i class="fa-solid fa-chevron-down" style="font-size: 0.7em; margin-left: 3px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="menu.html#coffee" class="dropdown-item"><i class="fa-solid fa-mug-saucer"></i> Specialty Coffee</a>
+            <a href="menu.html#matcha" class="dropdown-item"><i class="fa-solid fa-leaf"></i> Ceremonial Matcha</a>
+            <a href="menu.html#coolers" class="dropdown-item"><i class="fa-solid fa-glass-water"></i> Artisanal Coolers</a>
+            <a href="menu.html#shakes" class="dropdown-item"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</a>
+            <a href="menu.html#bakery" class="dropdown-item"><i class="fa-solid fa-bread-slice"></i> Fresh Bakery</a>
+            <a href="menu.html#food" class="dropdown-item"><i class="fa-solid fa-burger"></i> Comfort Food</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Switch Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="locations.html" class="btn btn-primary btn-sm">
+          <span>Find a Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-glyph">M</span>
+          <span>MØCHA</span>
+        </a>
+        <button class="drawer-close-btn" style="font-size: 1.5rem; color: var(--text-primary);"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="menu.html" class="mobile-nav-link">Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link">Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="events.html" class="mobile-nav-link">Events <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="locations.html" class="mobile-nav-link">Locations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link active">Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div>
+      <a href="locations.html" class="btn btn-accent" style="width: 100%; margin-bottom: 0.75rem;">Visit MØCHA Hub</a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Good Coffee. Better Vibes. IRL.</p>
+    </div>
+  </aside>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+        <span>Contact &amp; Reservations</span>
+      </div>
+      <h1 class="page-hero-title">Say Hello Over Coffee</h1>
+      <p class="page-hero-subtitle">
+        Whether you want to reserve a table for a study squad, host a private book launch, or just say hi — our inboxes are always open.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact & Enquiry Grid Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Info & Direct Channels -->
+        <div class="contact-info-panel reveal">
+          <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Direct Channels</span>
+          <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.75rem;">We're Here IRL</h2>
+          <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+            Fastest response is via WhatsApp or dropping into our Swaroop Nagar or Gomti Nagar hubs.
+          </p>
+
+          <div class="contact-channels">
+            <a href="tel:+919876543210" class="channel-card">
+              <div class="channel-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="channel-title">Phone &amp; Hotline</div>
+                <div class="channel-value">+91 98765 43210</div>
+              </div>
+            </a>
+
+            <a href="mailto:hello@mochacafe.in" class="channel-card">
+              <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="channel-title">General Enquiries</div>
+                <div class="channel-value">hello@mochacafe.in</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="channel-card">
+              <div class="channel-icon" style="color: #25D366;"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <div class="channel-title">Instant WhatsApp</div>
+                <div class="channel-value">Chat with Concierge</div>
+              </div>
+            </a>
+
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="channel-card">
+              <div class="channel-icon" style="color: #E1306C;"><i class="fa-brands fa-instagram"></i></div>
+              <div>
+                <div class="channel-title">Instagram DM</div>
+                <div class="channel-value">@mocha.irl</div>
+              </div>
+            </a>
+          </div>
+
+          <div style="background-color: var(--bg-secondary); border-radius: var(--radius-md); padding: 1.25rem; border: 1px solid var(--border-subtle);">
+            <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.35rem;">
+              <i class="fa-solid fa-clock text-accent-terracotta" style="margin-right: 6px;"></i> Operating Hours
+            </div>
+            <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+              Monday – Sunday: <strong>8:00 AM – 1:00 AM</strong><br>
+              Kitchen closes 45 minutes before closing. Coffee brews till the last second.
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Enquiry Form -->
+        <div class="contact-form-card reveal">
+          
+          <div id="contactFormContainer">
+            <span class="demo-branch-tag"><i class="fa-solid fa-envelope-open-text"></i> Quick Response</span>
+            <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem;">Send an Enquiry</h2>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 2rem;">
+              Fill in the form below and our team will get back to you within 2 hours.
+            </p>
+
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Your Name *</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="e.g. Aaryan Sharma" required>
+                  <div class="form-error-msg">Please enter your name.</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contactPhone">Phone / WhatsApp *</label>
+                  <input type="tel" id="contactPhone" class="form-control" placeholder="+91 98765 43210" required>
+                  <div class="form-error-msg">Valid 10-digit number required.</div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactEmail">Email Address *</label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="aaryan@example.com" required>
+                <div class="form-error-msg">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactLocation">Preferred Location</label>
+                  <select id="contactLocation" class="form-control">
+                    <option value="Kanpur (Swaroop Nagar)">MØCHA Kanpur (Swaroop Nagar)</option>
+                    <option value="Lucknow (Gomti Nagar)">MØCHA Lucknow (Gomti Nagar)</option>
+                    <option value="Delhi (Hauz Khas Village)">MØCHA Delhi (Hauz Khas Village)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contactType">Enquiry Type</label>
+                  <select id="contactType" class="form-control">
+                    <option value="Table Reservation">Table Reservation (4+ People)</option>
+                    <option value="Event Hosting">Private Event / Birthday / Book Club</option>
+                    <option value="Creator Collab">Brand / Creator Collaboration</option>
+                    <option value="Barista Careers">Careers / Barista Application</option>
+                    <option value="Feedback">Feedback &amp; Suggestions</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Message / Details *</label>
+                <textarea id="contactMessage" class="form-control" rows="4" placeholder="Tell us how many people, date, timing, or anything we can do to make your visit special..." required></textarea>
+                <div class="form-error-msg">Please enter your message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Submit Enquiry</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Form Success Receipt Box -->
+          <div id="contactSuccessBox" class="form-success-box">
+            <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+            <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 0.5rem; color: #2B8A3E;">Message Dispatched! ☕</h3>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+              Thank you for reaching out to MØCHA. We have logged your request under reference:
+            </p>
+            <div style="font-family: monospace; font-size: 1.1rem; font-weight: 800; background: rgba(0,0,0,0.05); padding: 0.5rem 1rem; border-radius: var(--radius-sm); display: inline-block; margin-bottom: 1.5rem; color: var(--espresso-900);">
+              <span class="ticket-ref">REQ-84920</span>
+            </div>
+            <p style="font-size: 0.88rem; color: var(--text-tertiary);">
+              Our concierge team will reply to your email and WhatsApp shortly.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="section bg-secondary">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-circle-question"></i> Good to Know</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc">Got questions about WiFi speeds, power plugs, bookings, or bringing your dog? We got you.</p>
+      </div>
+
+      <div class="faq-accordion reveal">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do you have high-speed WiFi and power sockets for work &amp; study?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! All MØCHA locations are equipped with 300–500 Mbps symmetrical optical fiber WiFi. Every table, booth, and bar seat features dedicated universal power sockets and fast USB-C ports so you never run out of juice mid-project.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can I host my birthday, book club, or private brand event at MØCHA?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Absolutely. We regularly host private acoustic gigs, startup demos, book clubs, and birthday celebrations. You can reserve specific sections or the entire café after hours. Fill out the enquiry form above or WhatsApp our events coordinator.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Are there dairy-free, oat milk, and vegan options available?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Over 80% of our menu can be made 100% plant-based. We carry Oatly Barista Edition oat milk, Silk almond milk, and organic soy milk. Plus, all oat milk upgrades are completely FREE on Oat Tuesdays!
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Are pets and dogs allowed inside the café?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! All our outdoor garden patios and terrace lounges are 100% pet-friendly. We even offer complimentary iced water bowls and dog-safe 'puppuccinos' (frothed lactose-free cream).
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What is your photography &amp; content creator policy?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Casual phone photography, reels, and vlogging are always welcome (and celebrated!). For professional commercial shoots with tripods, lights, and crew, please submit a quick Creator Collab enquiry so we can arrange dedicated timing.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-glyph">M</span>
+            <span>MØCHA</span>
+          </a>
+          <p class="footer-tagline">
+            “Good Coffee. Better Vibes.” <br>
+            A fictional specialty café crafted for Gen-Z creators, students, and urban coffee lovers in India.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Digital Menu</a></li>
+            <li><a href="about.html" class="footer-link">Our Story &amp; Philosophy</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Community Events</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Demo Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html" class="footer-link">MØCHA Kanpur (Swaroop Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Lucknow (Gomti Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Delhi (Hauz Khas)</a></li>
+            <li><a href="contact.html" class="footer-link">Table Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">The Secret Menu</h4>
+          <p class="footer-newsletter-text">Subscribe for weekly secret roast drops, playlist updates, and early event passes.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 MØCHA Café Brand. All Rights Reserved.</div>
+        <div class="demo-disclaimer-pill">
+          <i class="fa-solid fa-circle-info"></i> Fictional demo café website crafted for presentation &amp; client portfolio.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Lo-Fi Music Widget -->
+  <div class="floating-music-bar" title="Click to play / pause MØCHA Radio">
+    <div class="music-cover">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="music-info">
+      <span class="music-title">MØCHA Radio • Lo-Fi Espresso</span>
+      <span class="music-status">
+        <span class="wave-bars">
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+        </span>
+        <span class="music-status-text">Playing Vibe</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions-right">
+    <button class="back-to-top-btn" title="Back to top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/919876543210?text=Hey%20MOCHA!%20I'd%20like%20to%20get%20in%20touch%20with%20your%20team" target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Master JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>

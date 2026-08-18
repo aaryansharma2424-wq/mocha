@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Events &amp; Social Club — MØCHA | Open Mics, Game Nights &amp; Creator Meetups</title>
+  <meta name="description" content="Join the MØCHA Social Club. Book free and ticketed spots for weekly Open Mic nights, Board Game tournaments, Art & Coffee workshops, and Creator meetups across Kanpur, Lucknow, and Delhi.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="marquee-track">
+      <div class="marquee-item"><i class="fa-solid fa-microphone-lines"></i> <span>Open Mic Night @ Swaroop Nagar Kanpur this Thursday — 6 Performer slots left</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-palette"></i> <span>Art &amp; Coffee Canvas Workshop this Saturday @ Delhi Hauz Khas Hub</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-sparkles"></i> <span>Free Oat Milk upgrades every Tuesday across all branches</span></div>
+      <div class="marquee-item"><i class="fa-solid fa-microphone-lines"></i> <span>Open Mic Night @ Swaroop Nagar Kanpur this Thursday — 6 Performer slots left</span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="header-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-glyph">M</span>
+        <span>MØCHA</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <div class="nav-item-dropdown">
+          <a href="menu.html" class="nav-link">Menu <i class="fa-solid fa-chevron-down" style="font-size: 0.7em; margin-left: 3px;"></i></a>
+          <div class="dropdown-menu">
+            <a href="menu.html#coffee" class="dropdown-item"><i class="fa-solid fa-mug-saucer"></i> Specialty Coffee</a>
+            <a href="menu.html#matcha" class="dropdown-item"><i class="fa-solid fa-leaf"></i> Ceremonial Matcha</a>
+            <a href="menu.html#coolers" class="dropdown-item"><i class="fa-solid fa-glass-water"></i> Artisanal Coolers</a>
+            <a href="menu.html#shakes" class="dropdown-item"><i class="fa-solid fa-blender"></i> Shakes &amp; Frappes</a>
+            <a href="menu.html#bakery" class="dropdown-item"><i class="fa-solid fa-bread-slice"></i> Fresh Bakery</a>
+            <a href="menu.html#food" class="dropdown-item"><i class="fa-solid fa-burger"></i> Comfort Food</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="events.html" class="nav-link active">Events</a>
+        <a href="locations.html" class="nav-link">Locations</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle theme" title="Switch Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="locations.html" class="btn btn-primary btn-sm">
+          <span>Find a Table</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav-backdrop"></div>
+  <aside class="mobile-nav-drawer">
+    <div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-glyph">M</span>
+          <span>MØCHA</span>
+        </a>
+        <button class="drawer-close-btn" style="font-size: 1.5rem; color: var(--text-primary);"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="menu.html" class="mobile-nav-link">Menu <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="gallery.html" class="mobile-nav-link">Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="events.html" class="mobile-nav-link active">Events <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="locations.html" class="mobile-nav-link">Locations <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <div>
+      <a href="locations.html" class="btn btn-accent" style="width: 100%; margin-bottom: 0.75rem;">Visit MØCHA Hub</a>
+      <p style="font-size: 0.8rem; text-align: center; color: var(--text-muted);">Good Coffee. Better Vibes. IRL.</p>
+    </div>
+  </aside>
+
+  <!-- Page Hero Banner -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.7rem;"></i>
+        <span>Social Club &amp; Events</span>
+      </div>
+      <h1 class="page-hero-title">The MØCHA Social Club</h1>
+      <p class="page-hero-subtitle">
+        Where creators, indie musicians, developers, and late-night thinkers connect in real life. Reserve your spot or show up with friends.
+      </p>
+    </div>
+  </section>
+
+  <!-- Events Calendar Section -->
+  <section class="section">
+    <div class="container">
+      
+      <div class="section-header text-center reveal">
+        <span class="section-tag"><i class="fa-solid fa-ticket"></i> Upcoming Gatherings</span>
+        <h2 class="section-title">This Month's Lineup</h2>
+        <p class="section-desc">All events feature complimentary specialty coffee, high-speed WiFi, and a warm community atmosphere.</p>
+      </div>
+
+      <div class="events-grid">
+        
+        <!-- Event 1: Open Mic -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">22</div>
+              <div class="event-date-month">Aug</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&auto=format&fit=crop&q=80" alt="Open mic poetry stage">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 7:30 PM – 10:00 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Kanpur Hub</span>
+            </div>
+            <h3 class="event-title">Open Mic Night</h3>
+            <div class="event-quote">“Bring your voice. We'll bring the coffee.”</div>
+            <p class="event-desc">An intimate stage for raw poetry, indie acoustic tracks, storytelling, and honest laughter. Free entry with any drink order.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot filling-fast"></span> 6 spots remaining</span>
+              <button class="btn btn-accent btn-sm book-event-btn" data-event-title="Open Mic Night (Kanpur Hub)">
+                <i class="fa-solid fa-ticket"></i> Book a Spot
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2: Board Game Night -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">26</div>
+              <div class="event-date-month">Aug</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600&auto=format&fit=crop&q=80" alt="Board game night table">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 6:00 PM – 9:30 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Lucknow Hub</span>
+            </div>
+            <h3 class="event-title">Board Game Night</h3>
+            <div class="event-quote">“Competitive friendships encouraged.”</div>
+            <p class="event-desc">Settlers of Catan, Secret Hitler, Splendor, Codenames, and chess tables. Friendly gamemasters available to teach rules.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot open"></span> Open RSVP</span>
+              <button class="btn btn-accent btn-sm book-event-btn" data-event-title="Board Game Championship (Lucknow Hub)">
+                <i class="fa-solid fa-ticket"></i> Book a Spot
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3: Art & Coffee -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">29</div>
+              <div class="event-date-month">Aug</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&auto=format&fit=crop&q=80" alt="Canvas and acrylic art workshop">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 4:00 PM – 6:30 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Delhi Hub</span>
+            </div>
+            <h3 class="event-title">Art &amp; Coffee</h3>
+            <div class="event-quote">“Paint something. Sip something.”</div>
+            <p class="event-desc">Guided acrylic painting on canvas boards. Complete beginner-friendly. All brushes, easels, and cold brew lattes provided.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot filling-fast"></span> 4 spots remaining</span>
+              <button class="btn btn-accent btn-sm book-event-btn" data-event-title="Art & Coffee Masterclass (Delhi Hub)">
+                <i class="fa-solid fa-ticket"></i> Book a Spot
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 4: Live Acoustic -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">04</div>
+              <div class="event-date-month">Sep</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80" alt="Live acoustic guitar session">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 8:00 PM – 10:30 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Kanpur Hub</span>
+            </div>
+            <h3 class="event-title">Live Acoustic Evening</h3>
+            <div class="event-quote">“Good music. Warm lights. Better company.”</div>
+            <p class="event-desc">Unplugged indie covers and soulful folk originals under dim fairy lights. Candlelit booths and specialty hot chocolates.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot open"></span> 12 spots left</span>
+              <button class="btn btn-accent btn-sm book-event-btn" data-event-title="Live Acoustic Evening (Kanpur Hub)">
+                <i class="fa-solid fa-ticket"></i> Book a Spot
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 5: Creator Meetup -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">07</div>
+              <div class="event-date-month">Sep</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&auto=format&fit=crop&q=80" alt="Creative team collaboration">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 11:00 AM – 2:00 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Delhi Hub</span>
+            </div>
+            <h3 class="event-title">Creator &amp; Dev Meetup</h3>
+            <div class="event-quote">“For photographers, designers, musicians, developers and people building cool things.”</div>
+            <p class="event-desc">Showcase what you're building, get honest critique, find project co-founders, and enjoy unlimited batch brews.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot open"></span> Free Community Pass</span>
+              <button class="btn btn-accent btn-sm book-event-btn" data-event-title="Creator & Dev Meetup (Delhi Hub)">
+                <i class="fa-solid fa-ticket"></i> Book a Spot
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 6: Coffee Tasting -->
+        <div class="event-card reveal">
+          <div class="event-media">
+            <div class="event-date-badge">
+              <div class="event-date-day">12</div>
+              <div class="event-date-month">Sep</div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&auto=format&fit=crop&q=80" alt="Specialty coffee cupping spoons">
+          </div>
+          <div class="event-body">
+            <div class="event-meta">
+              <span><i class="fa-solid fa-clock"></i> 3:00 PM – 5:00 PM</span>
+              <span><i class="fa-solid fa-location-dot"></i> Lucknow Hub</span>
+            </div>
+            <h3 class="event-title">Single-Origin Cupping</h3>
+            <div class="event-quote">“Train your palate with our head barista.”</div>
+            <p class="event-desc">Learn cupping protocols, identify aroma wheel notes, and sample 5 rare micro-lots from Chikmagalur and Ethiopia.</p>
+            <div class="event-footer">
+              <span class="event-seats-status"><span class="status-dot filling-fast"></span> 3 spots left</span>
+              <button class="btn btn-accent btn-sm book-event-btn" data-event-title="Coffee Cupping Masterclass (Lucknow Hub)">
+                <i class="fa-solid fa-ticket"></i> Book a Spot
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Event Booking Modal -->
+  <div class="modal-overlay" id="eventBookingModal">
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+
+      <!-- Booking Form State -->
+      <div id="bookingFormContainer">
+        <span class="demo-branch-tag"><i class="fa-solid fa-calendar-check"></i> Instant Pass RSVP</span>
+        <h3 id="displayEventTitle" style="font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem;">Event Title</h3>
+        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 1.75rem;">
+          Fill in your details to secure your spot. You'll receive a digital confirmation pass instantly.
+        </p>
+
+        <form id="eventBookingForm">
+          <input type="hidden" id="bookingEventName" value="">
+
+          <div class="form-group">
+            <label class="form-label" for="guestName">Your Full Name *</label>
+            <input type="text" id="guestName" class="form-control" placeholder="e.g. Ananya Sharma" required>
+            <div class="form-error-msg">Please enter your name.</div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="guestPhone">WhatsApp / Mobile *</label>
+              <input type="tel" id="guestPhone" class="form-control" placeholder="+91 98765 43210" required>
+              <div class="form-error-msg">Valid 10-digit mobile required.</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="guestEmail">Email Address *</label>
+              <input type="email" id="guestEmail" class="form-control" placeholder="ananya@gmail.com" required>
+              <div class="form-error-msg">Valid email required.</div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="bookingBranch">Select Branch</label>
+              <select id="bookingBranch" class="form-control">
+                <option value="MØCHA Kanpur (Swaroop Nagar)">MØCHA Kanpur (Swaroop Nagar)</option>
+                <option value="MØCHA Lucknow (Gomti Nagar)">MØCHA Lucknow (Gomti Nagar)</option>
+                <option value="MØCHA Delhi (Hauz Khas Village)">MØCHA Delhi (Hauz Khas Village)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="guestCount">Number of Guests</label>
+              <select id="guestCount" class="form-control">
+                <option value="1">1 Person (Solo)</option>
+                <option value="2">2 People (Pair)</option>
+                <option value="3">3 People</option>
+                <option value="4">4+ People (Squad)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="guestNotes">Special Notes / Dietary / Song Request (Optional)</label>
+            <input type="text" id="guestNotes" class="form-control" placeholder="e.g. Need vegan milk, performing a Hindi acoustic original">
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; margin-top: 0.5rem;">
+            <i class="fa-solid fa-ticket"></i> Confirm &amp; Generate Event Pass
+          </button>
+        </form>
+      </div>
+
+      <!-- Success Ticket Card State -->
+      <div id="bookingSuccessCard" style="display: none; text-align: center;">
+        <div style="width: 60px; height: 60px; border-radius: 50%; background-color: #40C057; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 1.25rem;">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 0.35rem;">You're on the list! 🎉</h3>
+        <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.75rem;">
+          Your digital pass has been generated. Show this mock confirmation at the entrance.
+        </p>
+
+        <!-- Mock Digital Ticket -->
+        <div style="background-color: var(--bg-secondary); border: 2px dashed var(--border-strong); border-radius: var(--radius-lg); padding: 1.5rem; text-align: left; margin-bottom: 1.75rem; position: relative;">
+          <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-medium); padding-bottom: 0.75rem; margin-bottom: 1rem;">
+            <span style="font-weight: 800; font-family: var(--font-heading); color: var(--text-primary);">MØCHA SOCIAL PASS</span>
+            <span class="ticket-ref-code" style="font-family: monospace; font-size: 0.8rem; font-weight: 700; color: var(--accent-terracotta);">MOCHA-PASS-839201</span>
+          </div>
+          <div style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">GUEST NAME</div>
+          <div class="ticket-guest-name" style="font-size: 1.15rem; font-weight: 700; margin-bottom: 0.85rem;">Ananya Sharma</div>
+
+          <div style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">VENUE</div>
+          <div class="ticket-branch" style="font-size: 0.95rem; font-weight: 600; margin-bottom: 0.85rem;">MØCHA Kanpur (Swaroop Nagar)</div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.75rem; border-top: 1px solid var(--border-subtle);">
+            <div style="font-size: 0.75rem; color: var(--text-tertiary);">✨ Includes complimentary batch brew</div>
+            <div style="font-size: 1.5rem; color: var(--espresso-800);"><i class="fa-solid fa-qrcode"></i></div>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary" onclick="document.querySelector('#eventBookingModal').classList.remove('active')" style="width: 100%;">
+          <span>Done &amp; Close</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-glyph">M</span>
+            <span>MØCHA</span>
+          </a>
+          <p class="footer-tagline">
+            “Good Coffee. Better Vibes.” <br>
+            A fictional specialty café crafted for Gen-Z creators, students, and urban coffee lovers in India.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://spotify.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://whatsapp.com" target="_blank" rel="noopener" class="social-icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Digital Menu</a></li>
+            <li><a href="about.html" class="footer-link">Our Story &amp; Philosophy</a></li>
+            <li><a href="gallery.html" class="footer-link">Photo Gallery</a></li>
+            <li><a href="events.html" class="footer-link">Community Events</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Demo Hubs</h4>
+          <ul class="footer-links">
+            <li><a href="locations.html" class="footer-link">MØCHA Kanpur (Swaroop Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Lucknow (Gomti Ngr)</a></li>
+            <li><a href="locations.html" class="footer-link">MØCHA Delhi (Hauz Khas)</a></li>
+            <li><a href="contact.html" class="footer-link">Table Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">The Secret Menu</h4>
+          <p class="footer-newsletter-text">Subscribe for weekly secret roast drops, playlist updates, and early event passes.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-accent btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 MØCHA Café Brand. All Rights Reserved.</div>
+        <div class="demo-disclaimer-pill">
+          <i class="fa-solid fa-circle-info"></i> Fictional demo café website crafted for presentation &amp; client portfolio.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Lo-Fi Music Widget -->
+  <div class="floating-music-bar" title="Click to play / pause MØCHA Radio">
+    <div class="music-cover">
+      <i class="fa-solid fa-music"></i>
+    </div>
+    <div class="music-info">
+      <span class="music-title">MØCHA Radio • Lo-Fi Espresso</span>
+      <span class="music-status">
+        <span class="wave-bars">
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+          <span class="wave-bar"></span>
+        </span>
+        <span class="music-status-text">Playing Vibe</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Floating Action Buttons -->
+  <div class="floating-actions-right">
+    <button class="back-to-top-btn" title="Back to top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <a href="https://wa.me/919876543210?text=Hey%20MOCHA!%20I'd%20like%20to%20host%20a%20private%20event%20at%20your%20cafe" target="_blank" rel="noopener" class="floating-whatsapp-btn" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Master JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>
